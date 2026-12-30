@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">EduPath</string>
+    <string name="home">መነሻ</string>
+    <string name="courses">ኮርሶች</string>
+    <string name="lessons">ትምህርቶች</string>
+    <string name="quiz">ፈተና</string>
+    <string name="progress">ሂደት</string>
+    <string name="ai_tutor">AI አስተማሪ</string>
+    <string name="auth">መለያ</string>
+    <string name="downloads">ውርዶች</string>
+    <string name="settings">ቅንብሮች</string>
+</resources>
