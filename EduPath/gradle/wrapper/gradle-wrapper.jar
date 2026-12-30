@@ -1,0 +1,10 @@
+[BINARY FILE — Must be uploaded as a file, not pasted as text]
+
+Download URL:
+https://raw.githubusercontent.com/gradle/gradle/v8.9.0/gradle/wrapper/gradle-wrapper.jar
+
+How to upload via GitHub web UI:
+1. Open folder: gradle/wrapper/ (create via "Add file -> Create new file" if it doesn't exist yet; e.g. create gradle/wrapper/.gitkeep first)
+2. Click "Add file" -> "Upload files"
+3. Drag and drop gradle-wrapper.jar
+4. Click "Commit changes"
